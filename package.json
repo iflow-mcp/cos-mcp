@@ -1,5 +1,5 @@
 {
-  "name": "cos-mcp",
+  "name": "@iflow-mcp/cos-mcp",
   "version": "1.0.11",
   "type": "module",
   "main": "dist/index.js",
